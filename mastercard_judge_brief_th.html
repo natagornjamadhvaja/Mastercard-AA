@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mastercard Artist Accelerator Thailand - Judge Brief</title>
+  <style>
+    :root{
+      --mc-red:#EB001B;
+      --mc-orange:#F79E1B;
+      --mc-yellow:#FFB600;
+      --mc-black:#111111;
+      --mc-bg:#F8F8F8;
+      --mc-white:#FFFFFF;
+      --mc-text:#1B1B1B;
+      --mc-muted:#5F5F5F;
+      --mc-line:#E8E8E8;
+    }
+
+    *{box-sizing:border-box}
+
+    body{
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Thai","Helvetica Neue",Arial,sans-serif;
+      background:linear-gradient(180deg,#fff8f4 0%, #f8f8f8 100%);
+      color:var(--mc-text);
+      line-height:1.65;
+    }
+
+    .container{
+      max-width:1100px;
+      margin:0 auto;
+      padding:32px 20px 60px;
+    }
+
+    .hero{
+      position:relative;
+      overflow:hidden;
+      background:linear-gradient(135deg, var(--mc-black) 0%, #1f1f1f 45%, #2a2a2a 100%);
+      color:var(--mc-white);
+      border-radius:28px;
+      padding:42px 38px;
+      box-shadow:0 18px 40px rgba(0,0,0,.16);
+    }
+
+    .hero:before,
+    .hero:after{
+      content:"";
+      position:absolute;
+      border-radius:999px;
+      opacity:.95;
+      filter:blur(0.2px);
+    }
+
+    .hero:before{
+      width:240px;
+      height:240px;
+      background:var(--mc-red);
+      right:-70px;
+      top:-70px;
+    }
+
+    .hero:after{
+      width:240px;
+      height:240px;
+      background:var(--mc-orange);
+      right:40px;
+      top:-20px;
+      mix-blend-mode:screen;
+      opacity:.88;
+    }
+
+    .eyebrow{
+      display:inline-block;
+      background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.14);
+      color:#ffe6cf;
+      font-size:13px;
+      letter-spacing:.04em;
+      text-transform:uppercase;
+      padding:8px 12px;
+      border-radius:999px;
+      margin-bottom:14px;
+      position:relative;
+      z-index:2;
+    }
+
+    h1{
+      margin:0 0 10px 0;
+      font-size:clamp(30px, 4vw, 48px);
+      line-height:1.12;
+      max-width:760px;
+      position:relative;
+      z-index:2;
+    }
+
+    .subtitle{
+      margin:0;
+      max-width:720px;
+      font-size:18px;
+      color:#f4f4f4;
+      position:relative;
+      z-index:2;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:1.15fr .85fr;
+      gap:22px;
+      margin-top:24px;
+    }
+
+    .card{
+      background:var(--mc-white);
+      border:1px solid var(--mc-line);
+      border-radius:24px;
+      padding:26px 24px;
+      box-shadow:0 8px 24px rgba(0,0,0,.05);
+    }
+
+    .card.dark{
+      background:linear-gradient(180deg, #171717 0%, #111111 100%);
+      color:var(--mc-white);
+      border:none;
+    }
+
+    h2{
+      margin:0 0 14px 0;
+      font-size:24px;
+      line-height:1.2;
+      color:var(--mc-black);
+    }
+
+    .dark h2,
+    .dark h3,
+    .dark p,
+    .dark li{
+      color:var(--mc-white);
+    }
+
+    h3{
+      margin:0 0 10px 0;
+      font-size:18px;
+      line-height:1.3;
+      color:var(--mc-black);
+    }
+
+    p{
+      margin:0 0 12px 0;
+      color:var(--mc-text);
+    }
+
+    .muted{
+      color:var(--mc-muted);
+    }
+
+    .section{
+      margin-top:22px;
+    }
+
+    .pill-row{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top:14px;
+    }
+
+    .pill{
+      padding:10px 14px;
+      border-radius:999px;
+      font-size:14px;
+      font-weight:600;
+      border:1px solid transparent;
+    }
+
+    .pill.red{background:#fff0f2; color:var(--mc-red); border-color:#ffd2d9;}
+    .pill.orange{background:#fff5e8; color:#c96f00; border-color:#ffd7a4;}
+    .pill.yellow{background:#fff8dc; color:#8b6a00; border-color:#ffe18b;}
+    .pill.black{background:#f1f1f1; color:#1a1a1a; border-color:#d9d9d9;}
+
+    .info-list{
+      display:grid;
+      gap:12px;
+      margin:0;
+      padding:0;
+      list-style:none;
+    }
+
+    .info-item{
+      display:flex;
+      gap:12px;
+      align-items:flex-start;
+      padding:14px 16px;
+      border-radius:18px;
+      background:#fffaf5;
+      border:1px solid #ffe6c4;
+    }
+
+    .info-item strong{
+      display:block;
+      margin-bottom:2px;
+      color:var(--mc-black);
+    }
+
+    .badge{
+      min-width:34px;
+      height:34px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      font-weight:800;
+      font-size:14px;
+      color:#fff;
+      background:linear-gradient(135deg,var(--mc-red), var(--mc-orange));
+      box-shadow:0 6px 16px rgba(235,0,27,.22);
+      margin-top:2px;
+    }
+
+    .timeline{
+      display:grid;
+      gap:14px;
+      margin-top:10px;
+    }
+
+    .timeline-item{
+      padding:16px 18px;
+      border-radius:18px;
+      border:1px solid var(--mc-line);
+      background:linear-gradient(180deg,#ffffff 0%, #fffaf5 100%);
+    }
+
+    .timeline-item.special{
+      border-color:#ffd08d;
+      background:linear-gradient(180deg,#fff9ef 0%, #fff2dc 100%);
+    }
+
+    .timeline-title{
+      font-weight:800;
+      font-size:16px;
+      margin-bottom:4px;
+      color:var(--mc-black);
+    }
+
+    .timeline-date{
+      font-size:14px;
+      color:var(--mc-red);
+      font-weight:700;
+      margin-bottom:6px;
+    }
+
+    .artist-grid{
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0,1fr));
+      gap:10px;
+      margin-top:10px;
+    }
+
+    .artist{
+      padding:12px 14px;
+      border-radius:16px;
+      background:#111111;
+      color:#ffffff;
+      font-weight:700;
+      font-size:15px;
+      letter-spacing:.01em;
+    }
+
+    .criteria{
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0,1fr));
+      gap:12px;
+      margin-top:12px;
+    }
+
+    .criteria .item{
+      padding:14px 16px;
+      border-radius:18px;
+      background:linear-gradient(180deg,#fff 0%, #fff6ee 100%);
+      border:1px solid #ffe0ba;
+      font-weight:600;
+    }
+
+    a{
+      color:var(--mc-red);
+      text-decoration:none;
+      font-weight:700;
+    }
+
+    .footer-note{
+      margin-top:22px;
+      padding:16px 18px;
+      border-radius:18px;
+      background:linear-gradient(90deg, rgba(235,0,27,.08), rgba(247,158,27,.12));
+      border:1px solid #ffd6b0;
+      font-size:14px;
+      color:#4d4d4d;
+    }
+
+    @media (max-width: 860px){
+      .grid{
+        grid-template-columns:1fr;
+      }
+      .artist-grid,
+      .criteria{
+        grid-template-columns:1fr;
+      }
+      .hero{
+        padding:32px 24px;
+      }
+    }
+
+    @media print{
+      body{
+        background:#fff;
+      }
+      .container{
+        max-width:none;
+        padding:0;
+      }
+      .hero, .card{
+        box-shadow:none;
+      }
+      a{
+        color:inherit;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <div class="eyebrow">Mastercard Artist Accelerator Thailand</div>
+      <h1>Judge Brief: Open Mic & Final Showdown</h1>
+      <p class="subtitle">
+        เอกสารสรุปบทบาท หน้าที่ และภาพรวมรูปแบบงานสำหรับคณะกรรมการ
+        ในโปรแกรม Mastercard Artist Accelerator Thailand
+      </p>
+    </section>
+
+    <div class="grid">
+      <section class="card">
+        <h2>ภาพรวมบทบาทกรรมการ</h2>
+        <p>
+          คณะกรรมการจะมีบทบาทสำคัญในการร่วมพัฒนาและผลักดันศิลปินไทย ผ่านการให้คำแนะนำ
+          ประเมินผลงาน และร่วมเป็นส่วนหนึ่งของประสบการณ์หลักของโปรแกรม
+        </p>
+        <p class="muted">
+          โดยจะทำหน้าที่เป็น <strong>Commentator</strong> ในช่วง Open Mic และเป็น
+          <strong>กรรมการตัดสิน</strong> ในรอบ Final Showdown
+        </p>
+
+        <div class="pill-row">
+          <div class="pill red">Commentator</div>
+          <div class="pill orange">Real-time Feedback</div>
+          <div class="pill yellow">Artist Development</div>
+          <div class="pill black">Final Judging Panel</div>
+        </div>
+
+        <div class="section">
+          <h3>หน้าที่หลักของกรรมการ</h3>
+          <ul class="info-list">
+            <li class="info-item">
+              <div class="badge">1</div>
+              <div>
+                <strong>รับชมการแสดงสดและให้ความเห็นหลังจบโชว์</strong>
+                หลังศิลปินแสดง 1–2 เพลง จะเป็นช่วง Comment โดยกรรมการแบบ On-stage / Live
+              </div>
+            </li>
+            <li class="info-item">
+              <div class="badge">2</div>
+              <div>
+                <strong>มีส่วนร่วมในการให้คะแนนและประเมินศิลปิน</strong>
+                เพื่อคัดเลือกผู้ที่โดดเด่นเข้าสู่ Final Showdown
+              </div>
+            </li>
+            <li class="info-item">
+              <div class="badge">3</div>
+              <div>
+                <strong>ร่วมเป็นส่วนหนึ่งของภาพลักษณ์และความน่าเชื่อถือของโปรแกรม</strong>
+                ในฐานะ Mentor และ Industry Voice ของรายการ
+              </div>
+            </li>
+            <li class="info-item">
+              <div class="badge">4</div>
+              <div>
+                <strong>เข้าร่วม Final Showdown</strong>
+                เพื่อร่วมตัดสินผู้ชนะในรอบสุดท้ายของโปรแกรม
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card dark">
+        <h2>Open Mic Information</h2>
+        <div class="section">
+          <h3>สถานที่</h3>
+          <p><strong>Black Cabin, ทองหล่อ, กรุงเทพฯ</strong></p>
+          <p><a href="https://maps.app.goo.gl/RkENYRW5pJSdaAaM8" target="_blank" rel="noopener noreferrer">เปิดแผนที่สถานที่</a></p>
+        </div>
+
+        <div class="section">
+          <h3>เวลา</h3>
+          <p><strong>16:00 – 22:00 น.</strong></p>
+        </div>
+
+        <div class="section">
+          <h3>รูปแบบการแสดง</h3>
+          <p>
+            ศิลปินแต่ละรายจะแสดง <strong>1–2 เพลง</strong> ใช้เวลาประมาณ
+            <strong>15 นาที / ศิลปิน</strong> หลังจากนั้นจะเป็นช่วง
+            <strong>Judge Comment</strong> เพื่อให้ Feedback และประเมินการแสดง
+          </p>
+        </div>
+
+        <div class="section">
+          <h3>การถ่ายทอดสด</h3>
+          <p>TikTok LIVE พร้อมบรรยากาศโชว์สดและปฏิกิริยาจากผู้ชมแบบ Real-time</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="card section">
+      <h2>Open Mic Schedule</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-title">Week 1 — Standard Performance Round</div>
+          <div class="timeline-date">28 May 2026 | 16:00 – 22:00</div>
+          <div>ศิลปินนำเสนอการแสดงในรูปแบบที่สะท้อนตัวตนและสไตล์ปกติของศิลปิน เพื่อให้กรรมการได้เห็นศักยภาพพื้นฐานอย่างชัดเจน</div>
+        </div>
+
+        <div class="timeline-item special">
+          <div class="timeline-title">Week 2 — Creative Challenge Round</div>
+          <div class="timeline-date">4 June 2026 | 16:00 – 22:00</div>
+          <div>ศิลปินจะได้รับโจทย์ให้คิดโชว์ในรูปแบบที่แตกต่างจากโชว์ปกติของตนเอง เพื่อทดสอบความคิดสร้างสรรค์และความสามารถในการตีความใหม่</div>
+        </div>
+
+        <div class="timeline-item special">
+          <div class="timeline-title">Week 3 — Creative Challenge Round</div>
+          <div class="timeline-date">11 June 2026 | 16:00 – 22:00</div>
+          <div>ศิลปินจะได้รับโจทย์ต่อเนื่องในการออกแบบการแสดงที่แตกต่างจากแนวทางเดิม เพื่อแสดงพัฒนาการและความยืดหยุ่นของการทำโชว์</div>
+        </div>
+
+        <div class="timeline-item special">
+          <div class="timeline-title">Week 4 — Creative Challenge Round</div>
+          <div class="timeline-date">18 June 2026 | 16:00 – 22:00</div>
+          <div>ศิลปินจะได้รับโจทย์สุดท้ายในการสร้างโชว์ที่ไม่ใช่รูปแบบปกติของตนเอง เพื่อพิสูจน์ศักยภาพก่อนเข้าสู่การคัดเลือกรอบ Final Showdown</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Participating Artists (Tentative)</h2>
+        <div class="artist-grid">
+          <div class="artist">DOT DOT DOT</div>
+          <div class="artist">MUT MATTHEW</div>
+          <div class="artist">NT FOLK</div>
+          <div class="artist">BANANA JOGGING</div>
+          <div class="artist">SEKI</div>
+          <div class="artist">FAHLITHH</div>
+          <div class="artist">Cupnoodle</div>
+          <div class="artist">PANNAGUS</div>
+          <div class="artist">DONNIE GOON</div>
+          <div class="artist">CURS</div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Evaluation Criteria</h2>
+        <div class="criteria">
+          <div class="item">Live Performance Quality</div>
+          <div class="item">Creativity & Musicality</div>
+          <div class="item">Stage Presence</div>
+          <div class="item">Audience Engagement</div>
+          <div class="item">Judges’ Favorite</div>
+          <div class="item">Audience Response</div>
+        </div>
+
+        <div class="footer-note">
+          หมายเหตุ: ในสัปดาห์ที่ 2, 3 และ 4 กรรมการจะได้เห็นศิลปินในบริบทของโจทย์พิเศษ
+          ซึ่งช่วยประเมินศักยภาพด้านความคิดสร้างสรรค์ การตีความ และการพัฒนาโชว์ได้ชัดเจนยิ่งขึ้น
+        </div>
+      </section>
+    </div>
+
+    <section class="card section">
+      <h2>Final Showdown</h2>
+      <p>
+        ศิลปินที่ได้รับคัดเลือกจาก Open Mic จะเข้าสู่รอบ Final Showdown เพื่อแข่งขันบนเวทีใหญ่
+        และรับการสนับสนุนจากสื่อและแพลตฟอร์มอย่างครบวงจร
+      </p>
+      <p>
+        คณะกรรมการจะทำหน้าที่เป็น <strong>Final Judging Panel</strong> เพื่อร่วมประเมิน
+        และคัดเลือกผู้ชนะของโปรแกรม
+      </p>
+    </section>
+  </div>
+</body>
+</html>
